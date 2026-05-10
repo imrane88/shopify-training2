@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: mini-microservice
+
+server:
+  port: 8080
+
+# Actuator: expose health for probes and local checks
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: when_authorized

@@ -1,0 +1,6 @@
+com\example\microservice\dto\EchoRequest.class
+com\example\microservice\dto\EchoResponse.class
+com\example\microservice\dto\StatusResponse.class
+com\example\microservice\MicroserviceApplication.class
+com\example\microservice\controller\ApiController.class
+com\example\microservice\service\GreetingService.class
